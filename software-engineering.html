@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Software Engineering | Nigar Babayeva</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f6f8;
+            color: #263238;
+            line-height: 1.8;
+        }
+        header {
+            background: #172b4d;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        nav {
+            background: #243b55;
+            text-align: center;
+            padding: 15px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            display: inline-block;
+            margin: 8px 15px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        main {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        h2, h3 {
+            color: #172b4d;
+        }
+        .project-info {
+            background: #edf2f7;
+            padding: 20px;
+            border-left: 4px solid #243b55;
+            border-radius: 4px;
+        }
+        .button {
+            display: inline-block;
+            background: #243b55;
+            color: white;
+            padding: 12px 20px;
+            margin: 8px 8px 8px 0;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        .button:hover {
+            background: #172b4d;
+        }
+        footer {
+            background: #172b4d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        @media (max-width: 768px) {
+            main {
+                margin: 15px;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Software Design and Engineering</h1>
+    <p>Contact Service Application</p>
+    <p>Nigar Babayeva | Computer Science ePortfolio</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="software-engineering.html">Software Engineering</a>
+    <a href="algorithms.html">Algorithms and Data Structures</a>
+    <a href="databases.html">Databases</a>
+</nav>
+
+<main>
+
+    <h2>Contact Service</h2>
+
+    <div class="project-info">
+        <strong>Original Course:</strong> CS-320 Software Testing, Automation and Quality Assurance<br>
+        <strong>Created:</strong> July 2026<br>
+        <strong>Technologies:</strong> Java, JUnit, Eclipse<br>
+        <strong>Enhancement Category:</strong> Software Design and Engineering
+    </div>
+
+    <h2>Project Source Code</h2>
+
+    <a class="button" href="https://github.com/zamannigar/zamannigar.github.io/tree/main/Contact_Capstone/original">
+        Original Source Code
+    </a>
+
+    <a class="button" href="https://github.com/zamannigar/zamannigar.github.io/tree/main/Contact_Capstone/enhanced">
+        Enhanced Source Code
+    </a>
+
+    <a class="button" href="https://github.com/zamannigar/zamannigar.github.io/tree/main/Contact_Capstone">
+        Project Documentation
+    </a>
+
+    <h2>Enhancement Narrative</h2>
+
+    <h3>1. Artifact Description</h3>
+
+    <p>
+        I selected my Contact Service application, which I originally developed
+        in July 2026 for CS-320 Software Testing, Automation and Quality Assurance.
+        It's a Java program for managing contact records. Each contact has an ID,
+        first name, last name, phone number and address. The original project
+        focused on adding, updating and deleting contacts, along with JUnit tests
+        to check that the application handled valid and invalid information.
+        I chose to revisit it for my CS 499 capstone because the original
+        application worked on a small scale but had room to grow.
+    </p>
+
+    <h3>2. Why I Selected It and How I Improved It</h3>
+
+    <p>
+        I chose this artifact because it connects two parts of programming
+        I enjoy: writing Java code and testing if it behaves the way I expect.
+        It also gave me an opportunity to work with an existing project
+        instead of starting over. As someone interested in becoming a Solutions
+        Engineer, I expect to spend time understanding systems that are already
+        in use and finding practical ways to improve them.
+    </p>
+
+    <p>
+        My first enhancement plan was too limited. After receiving feedback
+        on my Module One assignment, I expanded the scope beyond adding a
+        search feature and more tests. I separated contact storage into a
+        ContactRepository class and kept contact operations in ContactService.
+        The service receives its repository through its constructor, which
+        makes the responsibilities of the classes clearer and reduces how
+        tightly they depend on each other.
+    </p>
+
+    <p>
+        I also added searches by name and phone number with predictable
+        sorting of results. I improved input validation and added checks
+        for duplicate contact IDs. JUnit tests helped me evaluate the
+        behavior of the application and check that the new features worked
+        with the original contact management operations.
+    </p>
+
+    <h3>3. Course Outcome Alignment</h3>
+
+    <p>
+        This enhancement helped me make progress toward Course Outcomes
+        3, 4 and 5. For Outcome 3, I evaluated the design of an existing
+        application and made choices about how to organize its data and
+        operations. Using a repository and sorting search results made me
+        think about how the program should behave as its responsibilities
+        increase.
+    </p>
+
+    <p>
+        For Outcome 4, I applied my knowledge of Java and software design
+        to improve an existing application. I used JUnit to evaluate the
+        updated behavior and worked on making the code easier to maintain.
+    </p>
+
+    <p>
+        For Outcome 5, I focused on input validation and defensive programming.
+        Rejecting invalid contact details and duplicate IDs helps protect
+        the consistency of the application's data. These improvements
+        represent progress toward a security mindset, but they aren't
+        a complete security assessment.
+    </p>
+
+    <p>
+        Outcomes 1 and 2 remain part of my capstone plan through my
+        professional self-assessment, documentation and ePortfolio
+        presentation.
+    </p>
+
+    <h3>4. Reflection on the Enhancement Process</h3>
+
+    <p>
+        The biggest challenge was realizing that the enhancement needed
+        to be more substantial than I originally planned. I started with
+        the idea of adding search functionality and a few tests.
+        The instructor's feedback pushed me to think more about the
+        structure of the program. I also had to troubleshoot the Eclipse
+        project while setting up the updated code and JUnit tests.
+    </p>
+
+    <p>
+        Working on this artifact helped me understand why separating
+        responsibilities matters. The repository handles storing contacts,
+        and the service handles contact operations. Keeping those tasks
+        separate made the code easier for me to follow and gave me a
+        clearer picture of how I'd maintain or extend it in the future.
+    </p>
+
+    <p>
+        What I'm taking from this milestone is that improving software
+        isn't always about adding the most features. Sometimes the more
+        important work is deciding where the code belongs, handling
+        unexpected input and testing changes before calling them finished.
+        These are skills I want to carry into my career as a Solutions Engineer.
+    </p>
+
+</main>
+
+<footer>
+    <p>Nigar Babayeva | CS 499 Computer Science Capstone</p>
+</footer>
+
+</body>
+</html>
