@@ -1,0 +1,109 @@
+Total records: 20000
+
+Original indexes:
+[
+  {
+    v: 2,
+    key: {
+      _id: 1
+    },
+    name: '_id_'
+  },
+  {
+    v: 2,
+    key: {
+      breed: 1
+    },
+    name: 'breed_1'
+  },
+  {
+    v: 2,
+    key: {
+      breed: 1,
+      outcome_type: 1
+    },
+    name: 'breed_1_outcome_type_1'
+  }
+]
+
+========== BEFORE ENHANCEMENT ==========
+{
+  rescueType: 'Water Rescue',
+  recordsReturned: 34,
+  documentsExamined: 1222,
+  indexKeysExamined: 1225,
+  averageExecutionTimeMs: 14.1
+}
+{
+  rescueType: 'Mountain Rescue',
+  recordsReturned: 38,
+  documentsExamined: 1006,
+  indexKeysExamined: 20000,
+  averageExecutionTimeMs: 104.3
+}
+{
+  rescueType: 'Disaster Rescue',
+  recordsReturned: 56,
+  documentsExamined: 926,
+  indexKeysExamined: 20000,
+  averageExecutionTimeMs: 64.9
+}
+
+========== AFTER ENHANCEMENT ==========
+{
+  rescueType: 'Water Rescue',
+  recordsReturned: 34,
+  documentsExamined: 34,
+  indexKeysExamined: 217,
+  averageExecutionTimeMs: 2.5
+}
+{
+  rescueType: 'Mountain Rescue',
+  recordsReturned: 38,
+  documentsExamined: 38,
+  indexKeysExamined: 545,
+  averageExecutionTimeMs: 5
+}
+{
+  rescueType: 'Disaster Rescue',
+  recordsReturned: 56,
+  documentsExamined: 56,
+  indexKeysExamined: 779,
+  averageExecutionTimeMs: 6
+}
+
+Updated indexes:
+[
+  {
+    v: 2,
+    key: {
+      _id: 1
+    },
+    name: '_id_'
+  },
+  {
+    v: 2,
+    key: {
+      breed: 1
+    },
+    name: 'breed_1'
+  },
+  {
+    v: 2,
+    key: {
+      breed: 1,
+      outcome_type: 1
+    },
+    name: 'breed_1_outcome_type_1'
+  },
+  {
+    v: 2,
+    key: {
+      animal_type: 1,
+      sex_upon_outcome: 1,
+      age_upon_outcome_in_weeks: 1,
+      breed: 1
+    },
+    name: 'rescue_filter_idx'
+  }
+]
