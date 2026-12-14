@@ -1,11 +1,168 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Computer Science ePortfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nigar Babayeva | Computer Science ePortfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            color: #263238;
+            margin: 0;
+            line-height: 1.8;
+        }
+        header {
+            background-color: #172b4d;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin-bottom: 10px;
+        }
+        header p {
+            margin: 5px 0;
+        }
+        nav {
+            background-color: #243b55;
+            padding: 15px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            display: inline-block;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        main {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 30px;
+            background-color: white;
+            border-radius: 8px;
+        }
+        h2, h3 {
+            color: #172b4d;
+        }
+        h2 {
+            border-bottom: 2px solid #172b4d;
+            padding-bottom: 10px;
+        }
+        h3 {
+            margin-top: 35px;
+        }
+        p {
+            margin-bottom: 20px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #546e7a;
+        }
+        @media (max-width: 768px) {
+            main {
+                margin: 15px;
+                padding: 20px;
+            }
+        }
+    </style>
 </head>
 <body>
-    <h1>Welcome to My ePortfolio</h1>
-    <p>I'm a Computer Science student at SNHU, working toward a career in Solutions Engineering.</p>
-    <p>This portfolio will feature my programming projects and improvements.</p>
+
+<header>
+    <h1>Nigar Babayeva</h1>
+    <p>Computer Science ePortfolio</p>
+    <p>Southern New Hampshire University</p>
+    <p>Aspiring Solutions Engineer</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="software-engineering.html">Software Engineering</a>
+    <a href="algorithms.html">Algorithms and Data Structures</a>
+    <a href="databases.html">Databases</a>
+</nav>
+
+<main>
+    <h2>Professional Self-Assessment</h2>
+
+    <p>As I approach the end of my computer science degree at Southern New Hampshire University, I can see a difference in how I approach technical problems compared to when I started. Two areas where I've improved the most are problem-solving and software testing. I've become better at breaking down problems, identifying what needs to change, and finding ways to test my solutions. Working on my ePortfolio gave me a chance to revisit some of my earlier projects and see what I'd approach differently with the knowledge I have now.</p>
+
+    <p>One of the most useful things I've learned during my education is how to work through a problem when the first solution doesn't work. Testing has become a bigger part of my development process because I want to understand why something works and what could cause it to fail. I also pay more attention to how I organize my code and how difficult it would be to make changes to it later.</p>
+
+    <p>My career goal is to become a Solutions Engineer. I'm interested in working with technology from a business perspective while still being involved in technical problem-solving. I'd like to work with customers, understand the problems they're experiencing, and help them find technical solutions that fit their needs. My computer science education has given me a technical foundation for pursuing this career, and developing my ePortfolio has given me work that I can discuss with potential employers.</p>
+
+    <h3>Collaboration and Communication</h3>
+
+    <p>Studying the software development lifecycle introduced me to Agile development and the Scrum framework. I gained an understanding of how development teams divide responsibilities, work with user stories, and plan their work across sprints. Learning about the different Scrum roles also gave me a better understanding of how business needs are translated into development tasks.</p>
+
+    <p>What I found useful about studying Agile was the idea of breaking a larger project into smaller tasks and reviewing the work as it progresses. This approach gives developers opportunities to catch problems earlier and adjust their work based on feedback. It also makes it easier for people outside the development team to understand the progress of a project.</p>
+
+    <p>Communication is an area that I want to continue working on because of my career interests. A customer who's experiencing a technical problem won't always have the background needed to understand the cause of that problem. As a Solutions Engineer, I'll need to ask the right questions and explain technical information in a way that makes sense to the person I'm working with.</p>
+
+    <p>Writing the narratives for my ePortfolio gave me some practice with this. I had to explain the problems I found in my original projects, why I chose my solutions, and how I tested the changes. Someone reviewing my portfolio should be able to understand the purpose of an improvement without having to read every line of my source code. Working on these narratives helped me think more about the audience reading my documentation.</p>
+
+    <h3>Algorithms and Data Structures</h3>
+
+    <p>Before working on my capstone enhancements, I'd already studied different data structures and algorithms through my programming coursework. Revisiting my Grocery Tracker application gave me a chance to apply that knowledge to an existing program and examine how different data structures could improve its functionality.</p>
+
+    <p>The original application tracked grocery purchases and displayed item frequencies. For my enhancement, I worked with a hash table, a trie, a priority queue, and sorting algorithms. Each data structure served a different purpose in the application. Working with them in the same project helped me better understand why the choice of a data structure depends on the operations the program needs to perform.</p>
+
+    <p>I also conducted performance benchmarks and created automated tests for the enhanced application. All 12 tests passed. Having these tests gave me a way to check the behavior of the program after making changes to its implementation.</p>
+
+    <p>This project was useful for my growth as a programmer because it gave me experience evaluating different approaches to solving a problem. I had to think about how the application stores information, how users retrieve it, and how the implementation affects performance. These are decisions that I expect to encounter again when working with larger applications.</p>
+
+    <h3>Software Engineering and Databases</h3>
+
+    <p>My Contact Service application gave me an opportunity to work on software architecture. I wanted to improve the organization of the original code and expand what the application could do without making it difficult to maintain.</p>
+
+    <p>I introduced a repository architecture to separate data storage responsibilities from the service logic. I also added XML storage so that contact information could persist after the application stopped running. Other changes included search and sorting features and improved input validation.</p>
+
+    <p>Working on this project helped me understand how the organization of a program affects future development. Separating responsibilities between components makes it easier to work on one part of the application without making unnecessary changes to another. I tested the enhanced application using JUnit, and all six tests passed.</p>
+
+    <p>My database enhancement took a different approach because I was working on performance issues in an existing application. The Grazioso Salvare Dashboard uses Python, MongoDB, and Dash to display animal shelter records and filter animals based on rescue requirements.</p>
+
+    <p>I created a compound index in MongoDB and compared query execution times before and after adding it. The database had 20,000 animal records, which gave me enough data to examine the effect of the index on the rescue filter queries.</p>
+
+    <p>The average query execution time for the Water Rescue filter decreased from 14.1 milliseconds to 2.5 milliseconds. The Mountain or Wilderness Rescue filter went from 104.3 milliseconds to 5 milliseconds, while the Disaster or Individual Tracking filter went from 64.9 milliseconds to 6 milliseconds.</p>
+
+    <p>I found this project interesting because I could see the effect of a database design decision through measurable results. The application could continue using its existing rescue filters while MongoDB processed the queries more efficiently. Examining the query execution statistics also helped me understand how indexes affect the amount of work the database performs when retrieving records.</p>
+
+    <h3>Security</h3>
+
+    <p>Studying software security changed how I look at potential problems in an application. Code can perform its intended function and still have weaknesses that put the application or its data at risk. Some of the areas I studied included vulnerability assessments, encryption, dependency checks, and secure coding practices.</p>
+
+    <p>Input validation is one area where I applied this knowledge during my capstone. When working on the Contact Service application, I improved the validation of contact information to reduce the chances of invalid data being processed or stored.</p>
+
+    <p>Working with MongoDB also made me more aware of credential management. Database credentials need to be protected, especially when source code is shared publicly. Hardcoding credentials in an application creates a security risk that developers need to account for before publishing their work.</p>
+
+    <p>Security is an area where I still have more to learn. I'd like to gain more experience identifying vulnerabilities in larger applications and understanding how different architectural decisions affect security. This knowledge will also be useful in my future career because businesses need to think about data protection when choosing and implementing technical solutions.</p>
+
+    <h3>My ePortfolio Artifacts</h3>
+
+    <p>I selected three projects for my ePortfolio because they gave me opportunities to work on different areas of computer science. Each project started with an existing application that I'd developed earlier in my education.</p>
+
+    <p>The Contact Service application focuses on software engineering and design. My work on this artifact included restructuring the application, adding persistent storage, and testing its functionality.</p>
+
+    <p>The Grocery Tracker application focuses on algorithms and data structures. I used this project to explore different methods of organizing and retrieving information while examining their performance.</p>
+
+    <p>The Grazioso Salvare Dashboard focuses on databases. My work on this artifact involved analyzing MongoDB queries, creating a compound index, and measuring changes in query execution performance.</p>
+
+    <p>What connects these projects is the process I followed when working on them. I reviewed the original code, identified areas that needed improvement, and tested my changes. The type of problem was different for each artifact, which gave me experience working with software architecture, algorithm implementation, and database optimization.</p>
+
+    <p>Looking back at my earlier work has helped me recognize how much my approach to software development has changed during my education. I'm more comfortable working with existing code, investigating problems, and using test results to evaluate my decisions. I still have areas where I want to improve, but I now have a better understanding of how to approach unfamiliar technical problems.</p>
+
+    <p>As I move toward a career as a Solutions Engineer, I want to continue building my technical knowledge while developing my ability to work with customers and understand their business needs. The projects in my ePortfolio give me examples of problems I've worked through and technical decisions I can explain. I plan to use this portfolio as a starting point for documenting my work and professional development beyond graduation.</p>
+
+</main>
+
+<footer>
+    <p>Nigar Babayeva | CS 499 Computer Science Capstone</p>
+</footer>
+
 </body>
 </html>
