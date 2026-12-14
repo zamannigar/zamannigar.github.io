@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Algorithms and Data Structures | Nigar Babayeva</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f6f8;
+            color: #263238;
+            line-height: 1.8;
+        }
+        header {
+            background: #172b4d;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        nav {
+            background: #243b55;
+            text-align: center;
+            padding: 15px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            display: inline-block;
+            margin: 8px 15px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        main {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        h2, h3 {
+            color: #172b4d;
+        }
+        .project-info {
+            background: #edf2f7;
+            padding: 20px;
+            border-left: 4px solid #243b55;
+            border-radius: 4px;
+        }
+        .button {
+            display: inline-block;
+            background: #243b55;
+            color: white;
+            padding: 12px 20px;
+            margin: 8px 8px 8px 0;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        .button:hover {
+            background: #172b4d;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #d5dce5;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background: #243b55;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background: #f4f6f8;
+        }
+        .table-container {
+            overflow-x: auto;
+        }
+        footer {
+            background: #172b4d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        @media (max-width: 768px) {
+            main {
+                margin: 15px;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Algorithms and Data Structures</h1>
+    <p>Grocery Tracker Application</p>
+    <p>Nigar Babayeva | Computer Science ePortfolio</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="software-engineering.html">Software Engineering</a>
+    <a href="algorithms.html">Algorithms and Data Structures</a>
+    <a href="databases.html">Databases</a>
+</nav>
+
+<main>
+
+    <h2>Grocery Tracker</h2>
+
+    <div class="project-info">
+        <strong>Original Course:</strong> CS-210 Programming Languages<br>
+        <strong>Created:</strong> February 22, 2026<br>
+        <strong>Technologies:</strong> C++, Standard Template Library, Visual Studio<br>
+        <strong>Enhancement Category:</strong> Algorithms and Data Structures
+    </div>
+
+    <h2>Project Source Code</h2>
+
+    <a class="button" href="https://github.com/zamannigar/zamannigar.github.io/tree/main/Grocery_Tracker_Capstone/original">
+        Original Source Code
+    </a>
+
+    <a class="button" href="https://github.com/zamannigar/zamannigar.github.io/tree/main/Grocery_Tracker_Capstone/enhanced">
+        Enhanced Source Code
+    </a>
+
+    <a class="button" href="https://github.com/zamannigar/zamannigar.github.io/tree/main/Grocery_Tracker_Capstone">
+        Project Files
+    </a>
+
+    <h2>Enhancement Narrative</h2>
+
+    <h3>1. Artifact Description</h3>
+
+    <p>
+        I selected my Grocery Tracker application, which I developed for
+        CS-210 Programming Languages on February 22, 2026. The application
+        was designed for a grocery store to keep track of how frequently
+        different products were purchased. It reads grocery records from
+        a text file, counts the occurrences of each item, displays item
+        frequencies, generates a histogram and creates a backup file.
+    </p>
+
+    <p>
+        The original program used an ordered map to store grocery items
+        and their frequencies. It worked for its intended purpose, but
+        I hadn't explored how different data structures could affect its
+        performance or functionality. Revisiting this project gave me
+        an opportunity to apply concepts I learned throughout the
+        Computer Science program to an application I was already
+        familiar with.
+    </p>
+
+    <h3>2. Why I Selected It and How I Improved It</h3>
+
+    <p>
+        I chose this artifact because I wanted to better understand how
+        the selection of a data structure affects the performance of
+        an application. The original Grocery Tracker was designed around
+        a small dataset. I wanted to see how the same approach would
+        perform with thousands or even a million unique grocery items.
+        This also relates to my career goal of becoming a Solutions
+        Engineer, since evaluating technical alternatives and understanding
+        their limitations are skills I expect to use professionally.
+    </p>
+
+    <p>
+        One of the first changes was introducing an unordered map alongside
+        the original ordered map. I kept the ordered map because it's
+        useful for displaying items alphabetically. The unordered map
+        uses hashing and has an average lookup complexity of O(1),
+        compared to O(log n) for the ordered map. Maintaining two
+        structures increases memory usage, but each serves a different
+        purpose.
+    </p>
+
+    <p>
+        I also implemented a trie to support prefix searching. Previously,
+        users needed to enter the complete name of a grocery item to
+        retrieve its frequency. With the enhanced version, entering
+        the letter "p" returned potatoes and pumpkins along with their
+        frequencies. The trie stores shared character sequences and
+        searches through the relevant branches to find matching items.
+    </p>
+
+    <p>
+        Another improvement was implementing a bounded priority queue
+        to identify the most frequently purchased products. The
+        application can retrieve the top K items without sorting the
+        entire dataset first. This approach has a time complexity of
+        O(n log k) when k is at least two, making it useful when only
+        a small number of results are needed from a large dataset.
+        I included a separate full sorting feature for users who want
+        to see every item ranked by frequency. The two ranking methods
+        use alphabetical order to resolve ties.
+    </p>
+
+    <h3>Performance Evaluation</h3>
+
+    <p>
+        I ran benchmarks in Visual Studio using five synthetic datasets
+        ranging from 100 to 1,000,000 unique items. Each trial performed
+        100,000 lookups, including searches for items that didn't exist.
+        The table shows the results for the smallest and largest datasets.
+    </p>
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Unique Items</th>
+                    <th>Ordered Map</th>
+                    <th>Hash Table</th>
+                    <th>Speedup</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>100</td>
+                    <td>538.316 ms</td>
+                    <td>174.062 ms</td>
+                    <td>3.09x</td>
+                </tr>
+                <tr>
+                    <td>1,000,000</td>
+                    <td>1,545.729 ms</td>
+                    <td>212.699 ms</td>
+                    <td>7.27x</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p>
+        All five benchmark comparisons passed verification, confirming
+        consistent results between the ordered map and hash table.
+        I also included 12 automated tests to evaluate frequency counting,
+        case-insensitive searching, prefix matching, ranking, sorting
+        and edge cases. All 12 tests passed when I ran the enhanced
+        application in Visual Studio.
+    </p>
+
+    <h3>3. Course Outcome Alignment</h3>
+
+    <p>
+        In my Module One enhancement plan, I identified Course Outcomes
+        3 and 4 as the main outcomes I wanted to achieve through this
+        artifact. My original plan was to use a vector and a sorting
+        algorithm to display grocery items by purchase frequency,
+        with alphabetical ordering used when two items had the same
+        frequency. I also wanted to compare different data structures
+        and improve my C++ programming skills.
+    </p>
+
+    <p>
+        I met my planned outcomes and expanded the scope of the
+        enhancement. As I worked on the project, I realized that
+        sorting was only one area where the original application
+        could be improved. I introduced a hash table for faster
+        item lookups, a trie for prefix searching and a priority
+        queue for identifying the most frequently purchased products.
+    </p>
+
+    <p>
+        For Course Outcome 3, I evaluated algorithmic solutions and
+        learned about the trade-offs of selecting different data
+        structures. The benchmark results helped me connect theoretical
+        time complexity to actual performance. I also learned why
+        maintaining multiple data structures can be useful, even
+        though it increases memory usage.
+    </p>
+
+    <p>
+        I met Course Outcome 4 by applying my knowledge of C++ and
+        the Standard Template Library to improve an existing application.
+        The new features give users more ways to retrieve and organize
+        grocery information. From my previous experience working in
+        sales, I can see how identifying popular products and accessing
+        information quickly could help employees make more informed
+        business decisions.
+    </p>
+
+    <p>
+        Course Outcome 5 wasn't part of my original plan for this
+        artifact, but I made some progress through input validation,
+        error handling and testing unexpected conditions. This wasn't
+        a complete security assessment, but it helped me develop
+        better defensive programming habits.
+    </p>
+
+    <p>
+        My outcome-coverage plan hasn't changed significantly.
+        Outcomes 1 and 2 remain part of my capstone plan through
+        my professional self-assessment, documentation and technical
+        communication.
+    </p>
+
+    <h3>4. Reflection on the Enhancement Process</h3>
+
+    <p>
+        One of the challenges I encountered early in the enhancement
+        process was a compilation error after modifying the original
+        frequency lookup function. I had accidentally left part of
+        the original function in the updated code, which caused
+        problems with the structure of the class. I also encountered
+        an issue where the application couldn't locate its input file.
+        I had to check the project files and resolve the file location
+        problem before I could continue testing. These issues reminded
+        me how important it is to test changes throughout development.
+    </p>
+
+    <p>
+        The benchmarking portion was interesting to me because I
+        could see an actual difference in performance instead of
+        relying entirely on what I knew about Big O notation.
+        Before the enhancement, I understood that hash tables
+        generally offer faster lookup performance than ordered maps.
+        Seeing the difference increase from approximately 3.09 times
+        to 7.27 times as the dataset grew made that concept more
+        meaningful.
+    </p>
+
+    <p>
+        At the same time, I learned that faster lookup performance
+        doesn't automatically make a data structure the best choice
+        for every operation. Keeping an ordered map, a hash table
+        and a trie increases the application's memory usage.
+        My benchmark didn't measure memory consumption or the time
+        needed to construct these structures, so the results only
+        represent lookup performance under the conditions I tested.
+        Compiler settings and hardware can also influence the
+        measurements.
+    </p>
+
+    <p>
+        Another useful part of this experience was testing the
+        heap-based ranking feature. When I requested the five most
+        frequently purchased products from a dataset with only four
+        unique items, the application correctly returned the four
+        available products. Testing situations like this helped me
+        think beyond the expected use of a feature and understand
+        what happens when users enter unexpected input.
+    </p>
+
+    <p>
+        Working on this artifact changed how I think about improving
+        software. When I originally created the Grocery Tracker,
+        my main focus was getting the correct output and meeting
+        the assignment requirements. This time, I spent more time
+        thinking about scalability, efficiency and the reasons
+        behind my design choices. I can see how this experience
+        relates to Solutions Engineering, where understanding a
+        customer's needs and evaluating different technical
+        approaches are important parts of finding a suitable solution.
+    </p>
+
+</main>
+
+<footer>
+    <p>Nigar Babayeva | CS 499 Computer Science Capstone</p>
+</footer>
+
+</body>
+</html>
