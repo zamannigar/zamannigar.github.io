@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Databases | Nigar Babayeva</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f6f8;
+            color: #263238;
+            line-height: 1.8;
+        }
+        header {
+            background: #172b4d;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        nav {
+            background: #243b55;
+            text-align: center;
+            padding: 15px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            display: inline-block;
+            margin: 8px 15px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        main {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        h2, h3 {
+            color: #172b4d;
+        }
+        .project-info {
+            background: #edf2f7;
+            padding: 20px;
+            border-left: 4px solid #243b55;
+            border-radius: 4px;
+        }
+        .button {
+            display: inline-block;
+            background: #243b55;
+            color: white;
+            padding: 12px 20px;
+            margin: 8px 8px 8px 0;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        .button:hover {
+            background: #172b4d;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #d5dce5;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background: #243b55;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background: #f4f6f8;
+        }
+        .table-container {
+            overflow-x: auto;
+        }
+        footer {
+            background: #172b4d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        @media (max-width: 768px) {
+            main {
+                margin: 15px;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Databases</h1>
+    <p>Grazioso Salvare Dashboard</p>
+    <p>Nigar Babayeva | Computer Science ePortfolio</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="software-engineering.html">Software Engineering</a>
+    <a href="algorithms.html">Algorithms and Data Structures</a>
+    <a href="databases.html">Databases</a>
+</nav>
+
+<main>
+
+    <h2>Grazioso Salvare Dashboard</h2>
+
+    <div class="project-info">
+        <strong>Original Course:</strong> CS-340 Client/Server Development<br>
+        <strong>Created:</strong> October 2026<br>
+        <strong>Technologies:</strong> Python, MongoDB, Dash, Codio<br>
+        <strong>Enhancement Category:</strong> Databases
+    </div>
+
+    <h2>Project Source Code</h2>
+
+    <a class="button" href="https://github.com/zamannigar/zamannigar.github.io/tree/main/Grazioso_Salvare_Capstone/original">
+        Original Source Code
+    </a>
+
+    <a class="button" href="https://github.com/zamannigar/zamannigar.github.io/tree/main/Grazioso_Salvare_Capstone/enhanced">
+        Enhanced Source Code
+    </a>
+
+    <a class="button" href="https://github.com/zamannigar/zamannigar.github.io/tree/main/Grazioso_Salvare_Capstone">
+        Project Documentation
+    </a>
+
+    <h2>Enhancement Narrative</h2>
+
+    <h3>1. Artifact Description</h3>
+
+    <p>
+        For the database category, I chose my Grazioso Salvare Dashboard
+        from CS-340, which I originally completed in October 2026.
+        I built it using Python, MongoDB and Dash to help a search
+        and rescue organization find dogs that meet different
+        training requirements. The dashboard retrieves animal shelter
+        records through a CRUD module and displays them in a table,
+        pie chart and map. Users can select Water Rescue, Mountain
+        or Wilderness Rescue, Disaster or Individual Tracking,
+        or Reset.
+    </p>
+
+    <h3>2. Why I Chose the Artifact and What I Changed</h3>
+
+    <p>
+        I chose this project because I wanted to improve the database
+        side of an application I'd already built. In CS-340, most of
+        my work focused on getting the filters and visualizations to
+        work together. For this milestone I focused on how efficiently
+        MongoDB retrieves records.
+    </p>
+
+    <p>
+        I kept the original filters and created a compound index on
+        animal type, sex, age in weeks and breed. I placed the fields
+        with equality conditions first, followed by age and breed.
+        Two rescue filters use case-insensitive regular expressions,
+        so I wanted to see how the index worked with those queries
+        as well as the Water Rescue query, which uses exact breed
+        matches.
+    </p>
+
+    <h3>Database Performance Evaluation</h3>
+
+    <p>
+        I tested the three queries in Codio with 20,000 animal records.
+        I kept the three existing indexes and used MongoDB execution
+        statistics to compare ten runs of each query before and
+        after adding the new index. Here are the results.
+    </p>
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Rescue Filter</th>
+                    <th>Before (ms)</th>
+                    <th>After (ms)</th>
+                    <th>Reduction</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Water Rescue</td>
+                    <td>14.1</td>
+                    <td>2.5</td>
+                    <td>82.3%</td>
+                </tr>
+                <tr>
+                    <td>Mountain Rescue</td>
+                    <td>104.3</td>
+                    <td>5.0</td>
+                    <td>95.2%</td>
+                </tr>
+                <tr>
+                    <td>Disaster Rescue</td>
+                    <td>64.9</td>
+                    <td>6.0</td>
+                    <td>90.8%</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p>
+        <em>Source: Codio benchmark results, included in the
+        technical artifact.</em>
+    </p>
+
+    <h3>3. Course Outcome Alignment</h3>
+
+    <p>
+        I met my planned goals for Course Outcomes 3 and 4 from
+        Module One. For Outcome 3, I compared query execution
+        statistics and weighed the costs and benefits of adding
+        an index. For Outcome 4, I used MongoDB to improve data
+        retrieval for my Python dashboard.
+    </p>
+
+    <p>
+        I kept the new index because all three queries examined
+        fewer documents and ran faster during testing. I don't
+        plan to change my original outcome coverage.
+    </p>
+
+    <h3>4. Reflection on the Enhancement Process</h3>
+
+    <p>
+        One challenge was figuring out how to measure improvement
+        when the database already had indexes. I kept those indexes
+        and used them as my starting point. I learned that field
+        order matters in a compound index and that different query
+        operators affect how much work MongoDB performs.
+    </p>
+
+    <p>
+        The Mountain Rescue query went from examining 1,006 documents
+        to just 38. Every filter returned the same number of records
+        before and after indexing. I also checked the Mountain Rescue
+        document IDs and confirmed that they matched exactly. After
+        adding the index, I opened the dashboard and checked that
+        the Mountain Rescue table still displayed results.
+    </p>
+
+    <p>
+        I learned that improving an application doesn't always mean
+        changing what users see on the screen. Sometimes the problem
+        is in how the database handles a request. Indexes take up
+        storage space and need maintenance when records are written,
+        so adding more isn't always the best choice.
+    </p>
+
+    <p>
+        My measurements show how much faster the database queries ran,
+        not how much faster the entire dashboard loaded. I'd like
+        to compare individual document IDs for the other two filters
+        and measure dashboard response times in the future.
+    </p>
+
+    <p>
+        I think knowing how to identify performance problems, test
+        possible solutions and explain the results will be useful
+        in my career because I want to become a Solutions Engineer.
+    </p>
+
+</main>
+
+<footer>
+    <p>Nigar Babayeva | CS 499 Computer Science Capstone</p>
+</footer>
+
+</body>
+</html>
